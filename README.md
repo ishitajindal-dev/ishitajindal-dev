@@ -36,6 +36,10 @@ The projects listed below are the ones included in my resume:
 - **JindalX (RCM)**
 - **Webority Website**
 
+### 🧪 Personal Portfolio Project
+
+- **[DevTrack — Project & Task Management Dashboard](https://github.com/ishitajindal-dev/portfolio/tree/main/devtrack)** — A responsive React dashboard featuring task creation, search, filters, completion tracking, and project progress cards.
+
 ---
 
 ### 💼 Experience
