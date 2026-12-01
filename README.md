@@ -29,13 +29,12 @@ I enjoy turning designs into clean, responsive interfaces and connecting them wi
 
 ### 🚀 Projects
 
-- **[BiteCraft](https://github.com/ishitajindal-dev/portfolio/tree/main/bitecraft)** — Recipe discovery application
+The projects listed below are the ones included in my resume:
+
 - **Food Me**
 - **Lumex**
 - **JindalX (RCM)**
 - **Webority Website**
-
-Explore more in my [portfolio repository](https://github.com/ishitajindal-dev/portfolio).
 
 ---
 
